@@ -1,0 +1,35 @@
+body{
+    background-color: aliceblue;
+    margin: 5%;
+}
+.billboard img{
+    width: 380px;
+}
+.billboard{
+    text-align: center;
+}
+.titulo{
+    text-align: center;
+}
+.titulo img{
+    width: 900px;
+}
+.descripcion{
+    width: 55%;
+    font-size: 14px;
+    line-height: 24px;
+    margin: 1rem auto;
+    font-family: Monospace;
+    color: gray;
+    opacity: 70%;
+  }
+.fototrending img{
+    width: 900px;
+  }
+.fototrending{
+    text-align: center;
+  }
+
+footer{
+    text-align: center;
+}
